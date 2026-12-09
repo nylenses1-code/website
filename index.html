@@ -3,24 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NY Lenses | DFW Sports, Portrait & Event Photography · Garland, TX</title>
+<title>Book Sports Photography in DFW | NY Lenses</title>
 <meta name="description" content="NY Lenses — DFW sports photographer based in Garland, TX. Sports coverage, athlete portraits, team photos, senior portraits, business headshots, and event photography across Garland, Rowlett, Richardson, Plano, and Dallas.">
 <meta name="keywords" content="DFW sports photographer, Garland sports photographer, Rowlett photographer, basketball photography DFW, team photos DFW, DFW event photography, DFW senior portraits, DFW headshots, athlete portraits DFW, sports coverage Dallas">
 <meta property="og:title" content="NY Lenses | DFW Sports & Portrait Photography">
 <meta property="og:description" content="Sports coverage, athlete portraits, team photos, senior portraits, and event photography across Garland, Rowlett, and DFW.">
 <meta property="og:url" content="https://nylenses.netlify.app">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://nylenses.netlify.app/DSC09014.jpg">
+<meta property="og:image" content="https://nylenses.netlify.app/booking-basketball-hero.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="NY Lenses | DFW Sports & Portrait Photography">
 <meta name="twitter:description" content="Sports coverage, athlete portraits, team photos, senior portraits, and event photography across Garland, Rowlett, and DFW.">
-<meta name="twitter:image" content="https://nylenses.netlify.app/DSC09014.jpg">
+<meta name="twitter:image" content="https://nylenses.netlify.app/booking-basketball-hero.webp">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Ccircle cx='18' cy='18' r='16' stroke='%23e2c98a' stroke-width='1.5' fill='none'/%3E%3Ccircle cx='18' cy='18' r='7' stroke='%23e2c98a' stroke-width='1.5' fill='none'/%3E%3Cline x1='18' y1='2' x2='13' y2='11' stroke='%23e2c98a' stroke-width='1.2'/%3E%3Cline x1='18' y1='2' x2='23' y2='11' stroke='%23e2c98a' stroke-width='1.2'/%3E%3Cline x1='32.8' y1='10' x2='23' y2='11' stroke='%23e2c98a' stroke-width='1.2'/%3E%3Cline x1='32.8' y1='10' x2='28' y2='19' stroke='%23e2c98a' stroke-width='1.2'/%3E%3Cline x1='27' y1='32' x2='28' y2='22' stroke='%23e2c98a' stroke-width='1.2'/%3E%3Cline x1='27' y1='32' x2='18' y2='27' stroke='%23e2c98a' stroke-width='1.2'/%3E%3Cline x1='9' y1='32' x2='18' y2='27' stroke='%23e2c98a' stroke-width='1.2'/%3E%3Cline x1='9' y1='32' x2='8' y2='22' stroke='%23e2c98a' stroke-width='1.2'/%3E%3Cline x1='3.2' y1='10' x2='8' y2='19' stroke='%23e2c98a' stroke-width='1.2'/%3E%3Cline x1='3.2' y1='10' x2='13' y2='11' stroke='%23e2c98a' stroke-width='1.2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://nylenses.netlify.app" crossorigin>
 <link rel="dns-prefetch" href="//nylenses.netlify.app">
-<link rel="preload" as="image" href="https://nylenses.netlify.app/DSC09014.jpg">
+<link rel="preload" as="image" href="https://nylenses.netlify.app/booking-basketball-hero.webp">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root {
@@ -471,31 +471,51 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{animation-duration:0.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:0.01ms!important;}
 }
+/* Booking homepage */
+body { --muted: #aaa398; }
+body.light-mode { --muted: #625a50; }
+.booking-skip { position: absolute; top: .6rem; left: .6rem; z-index: 10001; padding: .55rem .9rem; background: var(--ink); color: var(--bg); transform: translateY(-150%); }
+.booking-skip:focus { transform: none; }
+.booking-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .8fr);
+  align-items: center;
+  gap: clamp(2rem, 7vw, 7rem);
+  max-width: 1320px;
+  margin-inline: auto;
+  padding: 8rem 4rem 4rem;
+}
+.booking-kicker { color: var(--gold); font-size: .875rem; font-weight: 600; margin-bottom: 1rem; }
+.booking-hero h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: clamp(3rem, 6vw, 6rem); line-height: .97; letter-spacing: -.035em; }
+.booking-hero-intro { margin: 1.25rem 0 1.5rem; color: var(--ink2); font-size: clamp(1rem, 1.4vw, 1.2rem); max-width: 42ch; }
+.booking-hero-actions { display: flex; flex-wrap: wrap; gap: .7rem; }
+.booking-hero-actions .btn { padding: .75rem 1.05rem; font-size: .9rem; letter-spacing: 0; text-transform: none; border-radius: 3px; }
+.booking-editorial { display: inline-block; margin-top: 1rem; padding: .35rem 0; color: var(--ink2); text-underline-offset: .2em; }
+.booking-hero-photo img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.booking-date-label { color: var(--ink2); font-size: .875rem; font-weight: 600; }
+button.calendar-day, button.time-slot { background: var(--bg2); color: var(--ink); font-family: inherit; min-height: 40px; }
+button.calendar-day.selected, button.time-slot.slot-selected { background: var(--gold2); color: #15120d; }
+button.calendar-day:disabled { opacity: .45; }
+:focus-visible { outline: 2px solid var(--gold2); outline-offset: 3px; }
+@media (max-width: 1024px) { .booking-hero { padding-inline: 2.5rem; } }
+@media (max-width: 768px) {
+  .booking-hero { grid-template-columns: 1fr; gap: 1.75rem; padding: 6.5rem 1.5rem 2.75rem; }
+  .booking-desktop-break { display: none; }
+  .booking-hero-actions .btn { width: auto; }
+  .booking-hero-photo img { aspect-ratio: 5 / 4; object-fit: cover; object-position: center 40%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .anim-up { opacity: 1; transform: none; }
+  .booking-hero-actions .btn { transition: none; }
+}
+
 </style>
 </head>
 <body>
  
-<!-- LOADER -->
-<div id="loader">
-  <div class="loader-logo">
-    <svg viewBox="0 0 780 200" xmlns="http://www.w3.org/2000/svg">
-      <defs><clipPath id="lc"><ellipse cx="390" cy="100" rx="372" ry="92"/></clipPath></defs>
-      <ellipse cx="390" cy="100" rx="372" ry="92" fill="#e2c98a"/>
-      <ellipse cx="390" cy="100" rx="356" ry="76" fill="#0a0a0a"/>
-      <g clip-path="url(#lc)" font-family="'Arial Black','Impact',sans-serif" font-weight="900" fill="#e2c98a" text-anchor="middle" dominant-baseline="central">
-        <text x="90" y="103" font-size="54">N</text><text x="163" y="100" font-size="72">Y</text>
-        <text x="248" y="97" font-size="90">L</text><text x="326" y="96" font-size="100">E</text>
-        <text x="410" y="96" font-size="100">N</text><text x="494" y="97" font-size="90">S</text>
-        <text x="578" y="100" font-size="72">E</text><text x="652" y="103" font-size="54">S</text>
-      </g>
-      <ellipse cx="390" cy="100" rx="372" ry="92" fill="none" stroke="#e2c98a" stroke-width="7"/>
-      <ellipse cx="390" cy="100" rx="356" ry="76" fill="none" stroke="#e2c98a" stroke-width="2.5"/>
-    </svg>
-  </div>
-  <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
-  <span class="loader-sub">Garland · Rowlett · DFW</span>
-</div>
- 
+<a href="#main-content" class="booking-skip">Skip to content</a>
+
 <!-- NAV -->
 <nav id="siteNav">
   <a href="#" class="nav-logo" aria-label="NY Lenses" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">
@@ -523,7 +543,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
     <li><a href="#services">Services</a></li>
     <li><a href="#gallery">Gallery</a></li>
     <li><a href="#pricing">Pricing</a></li>
-    <li><a href="#contact" class="nav-book">Book a Shoot</a></li>
+    <li><a href="#contact" class="nav-book">Request a booking</a></li>
   </ul>
   <div style="display:flex;gap:0.6rem;align-items:center;">
     <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">MODE</button>
@@ -539,44 +559,26 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
   <a href="#services" onclick="closeMobileNav()">Services</a>
   <a href="#gallery" onclick="closeMobileNav()">Gallery</a>
   <a href="#pricing" onclick="closeMobileNav()">Pricing</a>
-  <a href="#contact" class="mob-book" onclick="closeMobileNav()">Book a Shoot</a>
+  <a href="#contact" class="mob-book" onclick="closeMobileNav()">Request a booking</a>
 </div>
  
-<!-- HERO -->
-<div class="hero-wrap">
-  <section class="hero">
-    <span class="hero-eyebrow">Garland · Rowlett · DFW</span>
-    <div class="hero-logo">
-      <svg viewBox="0 0 780 200" xmlns="http://www.w3.org/2000/svg" aria-label="NY Lenses Logo" preserveAspectRatio="xMidYMid meet">
-        <defs><clipPath id="hc"><ellipse cx="390" cy="100" rx="372" ry="92"/></clipPath></defs>
-        <ellipse cx="390" cy="100" rx="372" ry="92" fill="#e2c98a"/>
-        <ellipse cx="390" cy="100" rx="356" ry="76" fill="#0a0a0a"/>
-        <g clip-path="url(#hc)" font-family="'Arial Black','Impact',sans-serif" font-weight="900" fill="#e2c98a" text-anchor="middle" dominant-baseline="central">
-          <text x="90" y="103" font-size="54">N</text><text x="163" y="100" font-size="72">Y</text>
-          <text x="248" y="97" font-size="90">L</text><text x="326" y="96" font-size="100">E</text>
-          <text x="410" y="96" font-size="100">N</text><text x="494" y="97" font-size="90">S</text>
-          <text x="578" y="100" font-size="72">E</text><text x="652" y="103" font-size="54">S</text>
-        </g>
-        <ellipse cx="390" cy="100" rx="372" ry="92" fill="none" stroke="#e2c98a" stroke-width="7"/>
-        <ellipse cx="390" cy="100" rx="356" ry="76" fill="none" stroke="#e2c98a" stroke-width="2.5"/>
-      </svg>
+<main id="main-content">
+<section class="booking-hero" aria-labelledby="booking-title">
+  <div class="booking-hero-copy">
+    <p class="booking-kicker">Garland, TX · Dallas–Fort Worth</p>
+    <h1 id="booking-title">Sports photography<br class="booking-desktop-break"> in DFW</h1>
+    <p class="booking-hero-intro">Game coverage, team media days, and athlete portraits by Nahom Yacob. Portrait and event sessions are also available.</p>
+    <div class="booking-hero-actions">
+      <a href="#contact" class="btn btn-fill">Request a booking</a>
+      <a href="#pricing" class="btn btn-outline">View pricing</a>
     </div>
-    <p class="hero-tagline">DFW Sports, Portrait &amp; Event Photography</p>
-    <div class="hero-cta">
-      <a href="#contact" class="btn btn-fill">Book a Shoot</a>
-      <a href="#gallery" class="btn btn-outline">View Gallery</a>
-    </div>
-    <div class="hero-scroll"><div class="hero-scroll-line"></div><span>Scroll</span></div>
-  </section>
-</div>
- 
-<!-- Weather appears only after a shoot time is selected. -->
- 
-<!-- SERVICE STRIP -->
-<div class="service-strip">
-  Serving &nbsp;<span>Garland</span>&nbsp;·&nbsp;<span>Rowlett</span>&nbsp;·&nbsp;<span>Richardson</span>&nbsp;·&nbsp;<span>Plano</span>&nbsp;·&nbsp;<span>Dallas</span>&nbsp;·&nbsp;<span>Frisco</span>&nbsp;·&nbsp;<span>McKinney</span>&nbsp;·&nbsp;<span>Fort Worth</span>&nbsp; and all DFW communities
-</div>
- 
+    <a class="booking-editorial" href="https://nylenses.cc/">View editorial portfolio</a>
+  </div>
+  <figure class="booking-hero-photo">
+    <img src="booking-basketball-hero.webp" alt="A North Garland basketball player drives forward with the ball." width="840" height="1120" fetchpriority="high" decoding="async">
+  </figure>
+</section>
+
 <!-- SERVICES + PRICING -->
 <section id="services">
   <div class="sec-wrap">
@@ -616,7 +618,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
           <div class="sp-row"><span>1 person</span><span class="sp-amt">$30</span></div>
           <div class="sp-row"><span>2 people</span><span class="sp-amt">$25 each</span></div>
           <div class="sp-row"><span>3+ people</span><span class="sp-amt">$20 each</span></div>
-          <a href="#contact" class="sp-book" onclick="event.stopPropagation()">Book a Shoot →</a>
+          <a href="#contact" class="sp-book" onclick="event.stopPropagation()">Request a booking</a>
         </div>
       </div>
       <div class="srv-card anim-up" onclick="togglePricing('portraits-pricing')">
@@ -628,7 +630,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
           <div class="sp-row"><span>Duo</span><span class="sp-amt">$100–$150</span></div>
           <div class="sp-row"><span>Group</span><span class="sp-amt">$130–$180</span></div>
           <p class="sp-note">Final rate based on location &amp; session length</p>
-          <a href="#contact" class="sp-book" onclick="event.stopPropagation()">Book a Shoot →</a>
+          <a href="#contact" class="sp-book" onclick="event.stopPropagation()">Request a booking</a>
         </div>
       </div>
       <div class="srv-card anim-up" onclick="togglePricing('senior-pricing')">
@@ -638,7 +640,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
         <div class="srv-pricing" id="senior-pricing">
           <div class="sp-row"><span>Standard Session</span><span class="sp-amt">$80–$150</span></div>
           <p class="sp-note">Final rate based on location, duration &amp; # of locations</p>
-          <a href="#contact" class="sp-book" onclick="event.stopPropagation()">Book a Shoot →</a>
+          <a href="#contact" class="sp-book" onclick="event.stopPropagation()">Request a booking</a>
         </div>
       </div>
       <div class="srv-card anim-up" onclick="togglePricing('graduation-pricing')">
@@ -648,7 +650,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
         <div class="srv-pricing" id="graduation-pricing">
           <div class="sp-row"><span>Standard Session</span><span class="sp-amt">$80–$150</span></div>
           <p class="sp-note">Final rate based on location, duration &amp; # of locations</p>
-          <a href="#contact" class="sp-book" onclick="event.stopPropagation()">Book a Shoot →</a>
+          <a href="#contact" class="sp-book" onclick="event.stopPropagation()">Request a booking</a>
         </div>
       </div>
       <div class="srv-card anim-up" onclick="togglePricing('headshots-pricing')">
@@ -659,7 +661,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
           <div class="sp-row"><span>Individual</span><span class="sp-amt">$80–$120</span></div>
           <div class="sp-row"><span>Group / Staff</span><span class="sp-amt">$130–$180</span></div>
           <p class="sp-note">Final rate based on location &amp; session length</p>
-          <a href="#contact" class="sp-book" onclick="event.stopPropagation()">Book a Shoot →</a>
+          <a href="#contact" class="sp-book" onclick="event.stopPropagation()">Request a booking</a>
         </div>
       </div>
       <div class="srv-card anim-up" onclick="togglePricing('events-pricing')">
@@ -669,7 +671,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
         <div class="srv-pricing" id="events-pricing">
           <div class="sp-row"><span>Standard Coverage</span><span class="sp-amt">$100–$175</span></div>
           <p class="sp-note">Final rate based on event duration &amp; location</p>
-          <a href="#contact" class="sp-book" onclick="event.stopPropagation()">Book a Shoot →</a>
+          <a href="#contact" class="sp-book" onclick="event.stopPropagation()">Request a booking</a>
         </div>
       </div>
     </div>
@@ -708,7 +710,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
     <button class="g-load-more" id="gLoadMore" onclick="loadMoreGallery()">Load More →</button>
     <div class="gallery-cta anim-up">
       <p><strong>Ready to book?</strong> Send the date, location, and type of coverage you need. I can put together a simple package for sports, portraits, graduations, events, or social content.</p>
-      <a href="#contact">Book a Shoot</a>
+      <a href="#contact">Request a booking</a>
     </div>
   </div>
 </section>
@@ -774,7 +776,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
           <div class="p-row"><span>2+ people</span><span class="p-amt">$20 each</span></div>
           <p class="p-floor">Floor price: $20/person</p>
         </div>
-        <a href="#contact" class="p-book">Book a Shoot →</a>
+        <a href="#contact" class="p-book">Request a booking</a>
       </div>
       <div class="p-card anim-up">
         <div class="p-details">
@@ -785,7 +787,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
           <div class="p-row"><span>3+ people</span><span class="p-amt">$25 each</span></div>
           <p class="p-floor">Floor price: $25/person</p>
         </div>
-        <a href="#contact" class="p-book">Book a Shoot →</a>
+        <a href="#contact" class="p-book">Request a booking</a>
       </div>
       <div class="p-card anim-up">
         <div class="p-details">
@@ -796,7 +798,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
           <div class="p-row"><span>3+ people</span><span class="p-amt">$20 each</span></div>
           <p class="p-floor">Floor price: $20/person</p>
         </div>
-        <a href="#contact" class="p-book">Book a Shoot →</a>
+        <a href="#contact" class="p-book">Request a booking</a>
       </div>
       <div class="p-card anim-up">
         <div class="p-details">
@@ -806,7 +808,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
           <div class="p-row"><span>2+ people</span><span class="p-amt">$25 each</span></div>
           <p class="p-floor">Floor price: $25/person</p>
         </div>
-        <a href="#contact" class="p-book">Book a Shoot →</a>
+        <a href="#contact" class="p-book">Request a booking</a>
       </div>
       <div class="p-card anim-up">
         <div class="p-details">
@@ -818,7 +820,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
           <div class="p-row"><span>4+ people</span><span class="p-amt">$20 each</span></div>
           <p class="p-floor">Floor price: $20/person</p>
         </div>
-        <a href="#contact" class="p-book">Book a Shoot →</a>
+        <a href="#contact" class="p-book">Request a booking</a>
       </div>
       <div class="p-card anim-up">
         <div class="p-details">
@@ -830,7 +832,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
           <div class="p-row"><span>4+ people</span><span class="p-amt">$20 each</span></div>
           <p class="p-floor">Floor price: $20/person</p>
         </div>
-        <a href="#contact" class="p-book">Book a Shoot →</a>
+        <a href="#contact" class="p-book">Request a booking</a>
       </div>
       <div class="p-card anim-up">
         <div class="p-details">
@@ -841,7 +843,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
           <div class="p-row"><span>Group</span><span class="p-amt">$130–$180</span></div>
           <p class="p-floor">Final rate based on location &amp; session length</p>
         </div>
-        <a href="#contact" class="p-book">Book a Shoot →</a>
+        <a href="#contact" class="p-book">Request a booking</a>
       </div>
       <div class="p-card anim-up">
         <div class="p-details">
@@ -850,7 +852,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
           <div class="p-row"><span>Standard Session</span><span class="p-amt">$80–$150</span></div>
           <p class="p-floor">Final rate based on location, duration &amp; # of locations</p>
         </div>
-        <a href="#contact" class="p-book">Book a Shoot →</a>
+        <a href="#contact" class="p-book">Request a booking</a>
       </div>
       <div class="p-card anim-up">
         <div class="p-details">
@@ -859,7 +861,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
           <div class="p-row"><span>Standard Coverage</span><span class="p-amt">$100–$175</span></div>
           <p class="p-floor">Final rate based on event duration &amp; location</p>
         </div>
-        <a href="#contact" class="p-book">Book a Shoot →</a>
+        <a href="#contact" class="p-book">Request a booking</a>
       </div>
     </div>
     <div style="margin-top:2rem;display:flex;flex-direction:column;gap:0.65rem;">
@@ -883,12 +885,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
   <div class="sec-wrap">
     <div class="sec-head">
       <p class="sec-label">Let's work together</p>
-      <h2 class="sec-title">Book a Shoot</h2>
-    </div>
-    <div class="booking-quick-info anim-up">
-      <div class="booking-info-card"><strong>Turnaround</strong><p>Most edited galleries are delivered within 1–3 business days after the shoot.</p></div>
-      <div class="booking-info-card"><strong>Calendar</strong><p>Pick your preferred date and time. I’ll confirm availability before the shoot is official.</p></div>
-      <div class="booking-info-card"><strong>Instagram</strong><p>Recent work and updates are posted at <a href="https://www.instagram.com/ny_.lenses/" target="_blank" rel="noopener" style="color:var(--gold2);text-decoration:none;">@ny_.lenses</a>.</p></div>
+      <h2 class="sec-title">Request a booking</h2>
     </div>
     <div class="c-grid">
       <div class="c-info">
@@ -900,13 +897,9 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
           <a href="https://www.instagram.com/ny_.lenses/" target="_blank" rel="noopener" class="c-link"><span class="c-icon">IG</span><span>@ny_.lenses</span></a>
           <a href="sms:2142837683" class="c-link"><span class="c-icon">SMS</span><span>Text to book</span></a>
         </div>
-        <div class="c-response-info">
-          <div class="c-response-row"><span class="c-response-dot"></span><span>Typically responds within 2 hours</span></div>
-          <div class="c-response-row"><span class="c-response-label">CAL</span><span>Available 7 days · 8AM–9PM</span></div>
-        </div>
         <div class="booking-policy">
           <h4>Booking Policy</h4>
-          <p>Submitting the form does not automatically reserve the date. Your shoot is confirmed after date, time, location, coverage type, and final pricing are approved. Final pricing may change based on travel, event length, and group size.</p>
+          <p>Your date is reserved once we agree on timing, location, coverage, and price. Travel, event length, and group size can affect the final quote.</p>
         </div>
       </div>
       <div>
@@ -916,49 +909,50 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
             <h3 class="confirm-title">Request Sent!</h3>
             <p class="confirm-desc">Your coverage request has been received. Here's what happens next:</p>
             <div class="confirm-steps">
-              <div class="confirm-step"><span class="confirm-step-num">1</span><div><strong>Confirmation</strong><p>You'll hear back within 2 hours to confirm your date and time.</p></div></div>
+              <div class="confirm-step"><span class="confirm-step-num">1</span><div><strong>Confirmation</strong><p>I’ll reply by email to confirm availability.</p></div></div>
               <div class="confirm-step"><span class="confirm-step-num">2</span><div><strong>Coverage Details</strong><p>We'll lock in location, finalize pricing, and go over specific shots you want.</p></div></div>
-              <div class="confirm-step"><span class="confirm-step-num">3</span><div><strong>Shoot Day</strong><p>Show up, we shoot, and photos are delivered within 1–3 business days.</p></div></div>
+              <div class="confirm-step"><span class="confirm-step-num">3</span><div><strong>Shoot Day</strong><p>We’ll agree on the gallery delivery date when we confirm coverage.</p></div></div>
             </div>
             <a href="https://www.instagram.com/ny_.lenses/" target="_blank" rel="noopener" class="confirm-ig">See more work on Instagram →</a>
           </div>
         </div>
         <div data-fs-error style="display:none;margin-bottom:1.5rem;padding:1rem 1.1rem;background:rgba(180,60,60,0.06);color:#ba5252;border:1px solid rgba(180,60,60,0.14);font-size:0.85rem;"></div>
  
-        <p class="f-lead">Not sure what to book? Send the details and I’ll help you choose the right option. Pick a preferred date and time below, then I’ll confirm availability before anything is locked in.</p>
-        <form id="booking-form" novalidate>
+        <p class="f-lead">Tell me what you’re planning and when. I’ll confirm availability and pricing by email.</p>
+        <form id="booking-form" action="https://formspree.io/f/mzdykadb" method="post" novalidate>
           <div class="f-row">
             <div class="f-group">
-              <label>Your Name *</label>
+              <label for="fieldName">Your Name *</label>
               <input type="text" name="name" id="fieldName" placeholder="Full name" data-fs-field>
               <div class="f-error" id="errName">Please enter your full name.</div>
             </div>
             <div class="f-group">
-              <label>Email Address *</label>
+              <label for="fieldEmail">Email Address *</label>
               <input type="email" name="email" id="fieldEmail" placeholder="name@domain.com" data-fs-field>
               <div class="f-error" id="errEmail">Please enter a valid email.</div>
             </div>
           </div>
           <div class="f-row">
             <div class="f-group">
-              <label>Phone Number</label>
+              <label for="fieldPhone">Phone Number</label>
               <input type="tel" name="phone" id="fieldPhone" placeholder="(555) 000-0000">
               <div class="f-error" id="errPhone">Please enter a valid 10-digit number.</div>
             </div>
             <div class="f-group">
-              <label>Organization / Team</label>
-              <input type="text" name="organization" placeholder="Team, school, or business name">
+              <label for="fieldOrganization">Organization / Team</label>
+              <input type="text" name="organization" id="fieldOrganization" placeholder="Team, school, or business name">
             </div>
           </div>
           <div class="f-row">
             <div class="f-group">
-              <label>Event Location</label>
-              <input type="text" name="location" placeholder="City or venue">
+              <label for="fieldLocation">Event Location</label>
+              <input type="text" name="location" id="fieldLocation" placeholder="City or venue">
             </div>
             <div class="f-group">
-              <label>Type of Coverage *</label>
-              <select name="session" data-fs-field>
+              <label for="fieldSession">Type of Coverage *</label>
+              <select name="session" id="fieldSession" data-fs-field>
                 <option value="">Select session type…</option>
+                <option>Team media day or league coverage</option>
                 <option>Baseball / Softball — from $20/person</option>
                 <option>Football — from $25/person</option>
                 <option>Soccer — from $20/person</option>
@@ -973,24 +967,25 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
                 <option>Graduations — $80–$150</option>
                 <option>Parties &amp; Events — $100–$175</option>
               </select>
+              <div class="f-error" id="errSession">Please choose a coverage type.</div>
             </div>
           </div>
           <div class="f-group">
-            <label>Select Shoot Date &amp; Time *</label>
-            <p class="calendar-helper">This calendar is for your preferred shoot time. The booking is official only after I confirm the details and final price with you.</p>
+            <p class="booking-date-label">Preferred date and time *</p>
+            <p class="calendar-helper">Choose a preferred date and time in Central time.</p>
             <input type="hidden" name="selected_date" id="selectedDateInput">
             <input type="hidden" name="selected_time" id="selectedTimeInput">
             <div class="calendar-box">
               <div class="calendar-header">
-                <button type="button" class="calendar-nav-btn" id="prevMonthBtn">‹</button>
+                <button type="button" class="calendar-nav-btn" id="prevMonthBtn" aria-label="Previous month">‹</button>
                 <div class="calendar-month" id="calendarMonthTitle"></div>
-                <button type="button" class="calendar-nav-btn" id="nextMonthBtn">›</button>
+                <button type="button" class="calendar-nav-btn" id="nextMonthBtn" aria-label="Next month">›</button>
               </div>
               <div class="calendar-weekdays"><div>Su</div><div>Mo</div><div>Tu</div><div>We</div><div>Th</div><div>Fr</div><div>Sa</div></div>
               <div class="calendar-days" id="calendarDaysGrid"></div>
             </div>
             <div class="time-slots-wrap" id="timeSlotsWrap" style="display:none;">
-              <span class="time-slots-label">Available Times</span>
+              <span class="time-slots-label">Preferred time (Central)</span>
               <div class="time-slots-grid" id="timeSlotsGrid"></div>
               <div class="time-weather-info" id="timeWeatherInfo">
                 <span id="twIcon">Weather</span>
@@ -1003,8 +998,8 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
             <div class="f-date-error" id="errDateTime">Please select both a date and a time slot.</div>
           </div>
           <div class="f-group">
-            <label>Estimated Group Size</label>
-            <select name="group_size" data-fs-field>
+            <label for="fieldGroupSize">Estimated Group Size</label>
+            <select name="group_size" id="fieldGroupSize" data-fs-field>
               <option value="">Select size…</option>
               <option>Individual (1)</option>
               <option>Duo (2)</option>
@@ -1013,10 +1008,9 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
             </select>
           </div>
           <div class="f-group">
-            <label>Message &amp; Notes</label>
-            <textarea name="message" placeholder="Tell me about your coverage needs — event type, dates, location, specific shots you want, or any other details." data-fs-field></textarea>
+            <label for="fieldMessage">Message &amp; Notes</label>
+            <textarea name="message" id="fieldMessage" placeholder="Tell me about your coverage needs — event type, dates, location, specific shots you want, or any other details." data-fs-field></textarea>
           </div>
-          <p class="form-policy-note"><span>Booking policy:</span> this form is a request, not an automatic reservation. I’ll confirm your date, time, location, coverage type, and final price before the shoot is locked in.</p>
           <button type="submit" class="f-send">Send Booking Request</button>
         </form>
       </div>
@@ -1024,13 +1018,15 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
   </div>
 </section>
  
+</main>
+
 <!-- STICKY CTA -->
 <div class="sticky-cta" id="stickyCta">
   <div class="sticky-cta-text">
     <strong>NY Lenses</strong>
     <span>Garland · Rowlett · DFW</span>
   </div>
-  <a href="#contact" class="sticky-cta-btn">Book a Shoot →</a>
+  <a href="#contact" class="sticky-cta-btn">Request a booking</a>
 </div>
  
 <!-- FOOTER -->
@@ -1043,6 +1039,7 @@ body.light-mode #lightbox { background:rgba(250,248,244,0.99); }
     </div>
     <div class="footer-links">
       <a href="#gallery">Gallery</a>
+      <a href="https://nylenses.cc/">Editorial portfolio</a>
       <a href="https://www.instagram.com/ny_.lenses/" target="_blank" rel="noopener">Instagram</a>
       <a href="#contact">Contact</a>
       <a href="#pricing">Pricing</a>
@@ -1066,13 +1063,6 @@ const LOCAL_FALLBACKS = {
 };
 function photoURL(file){ return LOCAL_SITE_IMAGES.has(file) ? file : BASE + file; }
 
- 
-// ── BOOKED SLOTS ──
-function getBookedSlots(){try{return JSON.parse(localStorage.getItem('nyl_booked_slots')||'{}')}catch(e){return{}}}
-function saveBookedSlots(d){localStorage.setItem('nyl_booked_slots',JSON.stringify(d))}
-function isDateFullyBooked(ds){const b=getBookedSlots();return b[ds]&&b[ds].length>=ALL_TIMES.length}
-function isSlotBooked(ds,t){const b=getBookedSlots();return b[ds]&&b[ds].includes(t)}
-function bookSlot(ds,t){const b=getBookedSlots();if(!b[ds])b[ds]=[];if(!b[ds].includes(t))b[ds].push(t);saveBookedSlots(b)}
  
 const ALL_TIMES=['8:00 AM','9:00 AM','10:00 AM','11:00 AM','12:00 PM','1:00 PM','2:00 PM','3:00 PM','4:00 PM','5:00 PM','6:00 PM'];
  
@@ -1215,16 +1205,18 @@ function buildCalendar(){
   for(let i=0;i<startDay;i++){const el=document.createElement('div');el.className='calendar-day empty';grid.appendChild(el)}
   const today=new Date();
   for(let d=1;d<=totalDays;d++){
-    const el=document.createElement('div');el.className='calendar-day';
+    const el=document.createElement('button');el.type='button';el.className='calendar-day';
     const dateStr=`${yr}-${String(mo+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`;
     const dateObj=new Date(yr,mo,d);dateObj.setHours(23,59,59,999);
     const numSpan=document.createElement('span');numSpan.textContent=d;el.appendChild(numSpan);
-    if(dateObj<today){el.classList.add('disabled')}
-    else if(isDateFullyBooked(dateStr)){el.classList.add('booked');el.title='Fully booked'}
+    el.setAttribute('aria-label', new Date(yr, mo, d).toLocaleDateString('en-US', {dateStyle:'full'}));
+    if(dateObj<today){el.classList.add('disabled');el.disabled=true}
     else{
-      if(dateStr===chosenDateString)el.classList.add('selected');
+      el.classList.toggle('selected',dateStr===chosenDateString);
+      el.setAttribute('aria-pressed',String(dateStr===chosenDateString));
       el.onclick=()=>{
-        document.querySelectorAll('.calendar-day').forEach(c=>c.classList.remove('selected'));
+        document.querySelectorAll('button.calendar-day').forEach(c=>{c.classList.remove('selected');c.setAttribute('aria-pressed','false')});
+        el.setAttribute('aria-pressed','true');
         el.classList.add('selected');chosenDateString=dateStr;chosenTimeString='';
         document.getElementById('selectedDateInput').value=dateStr;
         document.getElementById('selectedTimeInput').value='';
@@ -1240,20 +1232,21 @@ function renderTimeSlots(dateStr){
   const wrap=document.getElementById('timeSlotsWrap'),grid=document.getElementById('timeSlotsGrid');
   wrap.style.display='block';grid.innerHTML='';
   ALL_TIMES.forEach(time=>{
-    const el=document.createElement('div');el.className='time-slot';el.textContent=time;
-    if(isSlotBooked(dateStr,time)){el.classList.add('slot-booked')}
-    else{el.onclick=()=>{
-      document.querySelectorAll('.time-slot').forEach(s=>s.classList.remove('slot-selected'));
+    const el=document.createElement('button');el.type='button';el.className='time-slot';el.textContent=time;
+    el.setAttribute('aria-pressed','false');
+    el.onclick=()=>{
+      document.querySelectorAll('.time-slot').forEach(s=>{s.classList.remove('slot-selected');s.setAttribute('aria-pressed','false')});
+      el.setAttribute('aria-pressed','true');
       el.classList.add('slot-selected');chosenTimeString=time;
       document.getElementById('selectedTimeInput').value=time;
       showTimeWeather(dateStr,time);
-    }}
+    };
     grid.appendChild(el);
   });
 }
  
-document.getElementById('prevMonthBtn').onclick=()=>{calendarDate.setMonth(calendarDate.getMonth()-1);buildCalendar()};
-document.getElementById('nextMonthBtn').onclick=()=>{calendarDate.setMonth(calendarDate.getMonth()+1);buildCalendar()};
+document.getElementById('prevMonthBtn').onclick=()=>{calendarDate.setMonth(calendarDate.getMonth()-1,1);buildCalendar()};
+document.getElementById('nextMonthBtn').onclick=()=>{calendarDate.setMonth(calendarDate.getMonth()+1,1);buildCalendar()};
 buildCalendar();
  
 // ── FORM VALIDATION ──
@@ -1270,10 +1263,11 @@ document.getElementById('booking-form').addEventListener('submit',function(e){
   markField(email,emailOk);showErr('errEmail',!emailOk);if(!emailOk)valid=false;
   const phone=document.getElementById('fieldPhone');
   if(phone){const d=phone.value.replace(/\D/g,'');const ok=d.length===0||d.length>=10;markField(phone,ok||d.length===0);showErr('errPhone',!ok&&d.length>0);if(!ok&&d.length>0)valid=false}
+  const session=document.getElementById('fieldSession');
+  showErr('errSession',!session.value);if(!session.value)valid=false;
   const date=document.getElementById('selectedDateInput').value,time=document.getElementById('selectedTimeInput').value;
   showErr('errDateTime',!(date&&time));if(!(date&&time))valid=false;
   if(!valid){e.preventDefault();e.stopPropagation();const firstErr=document.querySelector('.f-group input.invalid');if(firstErr)firstErr.scrollIntoView({behavior:'smooth',block:'center'});return false}
-  if(date&&time){bookSlot(date,time);buildCalendar()}
 });
  
 // ── GALLERY ──
@@ -1474,13 +1468,6 @@ async function sharesite(){
   else{await navigator.clipboard.writeText(url);const t=document.getElementById('shareToast');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2500)}}
   catch(e){const t=document.getElementById('shareToast');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2500)}
 }
- 
-// ── LOADER ──
-(function(){
-  const loader=document.getElementById('loader');if(!loader)return;
-  const hide=()=>{loader.classList.add('hidden');setTimeout(()=>{loader.style.display='none'},500)};
-  setTimeout(hide,700);window.addEventListener('load',()=>setTimeout(hide,300));setTimeout(hide,2200);
-})();
  
 // ── MOBILE NAV ──
 function closeMobileNav(){document.getElementById('mobileNav').classList.remove('open');document.getElementById('menuBtn').classList.remove('open');document.body.style.overflow=''}
